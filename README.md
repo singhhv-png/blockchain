@@ -180,3 +180,4 @@ Tests cover:
 ## License
 
 MIT
+Updated README documentation.
